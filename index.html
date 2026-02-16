@@ -2,33 +2,88 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Portfolio Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sosana Ashraf | Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-  <img src="https://i.postimg.cc/wjrJNWkL/Whats-App-Image-2025-06-21-at-10-32-52-3c28d6ba.jpg" alt="My photo" />
 
+  <!--Introduction -->
+  <header class="header">
     <h1>Sosana Ashraf</h1>
- 
     <p>
-      I study computer science and I love learning programming and web design.  
-      This is the first portfolio page I’ve created using HTML and CSS in a simple way.  
-      I also really love reading books, and I can draw very well.
+      My name is <b>Sosana Ashraf</b>, and I am a passionate web developer.
+      This is the first portfolio page I’ve created using HTML and CSS in a simple and clean way.
+      I truly enjoy building beautiful websites and continuously learning new technologies.
     </p>
+    <hr>
+  </header>
 
-    <h2>My Skills</h2>
-    <ul class="skills">
-      <li>Effective Communication</li>
-      <li>Critical Thinking</li>
-      <li>Teamwork</li>
-      <li>Problem Solving</li>
-      <li>Drawing</li>
-      <li>Reading Books</li>
-    </ul>
+  <!--MY SKILLS-->>
+  <section class="about-section">
 
-    <h2>Contact</h2>
-    <p>Email: <a href="sosanaashraf261@gmail.com">sosanaashraf261@gmail.com</a></p>
-  </div>
+    <div class="skills">
+      <h2 class="section-title">My Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3>Web Development</h3>
+          <p>HTML5, CSS3, JavaScript</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Programming</h3>
+          <p>C++, Java, Python</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Tools</h3>
+          <p>Git & GitHub</p>
+        </div>
+
+        <div class="skill-card">
+          <h3>Soft Skills</h3>
+          <p>Problem Solving, Teamwork, Effective Communication</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="profile-image">
+      <img src="https://i.postimg.cc/wjrJNWkL/Whats-App-Image-2025-06-21-at-10-32-52-3c28d6ba.jpg" alt="Profile Image">
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact-container">
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:sosanaashraf261@gmail.com">sosanaashraf261@gmail.com</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sosana-ashraf-070a492a4" target="_blank">
+      linkedin.com/in/sosana-ashraf-070a492a4</a></p>
+      </div>
+
+      <div class="contact-form">
+        <form>
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Sosana Ashraf. All rights reserved.</p>
+  </footer>
+
+>>>>>>> f850922 (Updated portfolio files)
 </body>
 </html>
